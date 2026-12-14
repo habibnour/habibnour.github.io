@@ -1,5 +1,5 @@
 ---
-title: "Modélisation des Structures Élancées"
+title: "Modélisation des Structures Élancées, EN: modelling of slender structures"
 collection: teaching
 type: "Course"
 permalink: /teaching/2026-modelisation-structures-elancees
