@@ -8,4 +8,5 @@ date: 2026-09-01
 location: "Palaiseau, France"
 ---
 
-16-hour course on the modelling of slender structures, academic year 2026-2027.
+Undergraduate course, Teaching Assistant
+Teaching Assistant for 16-hour course on the modelling of slender structures.
